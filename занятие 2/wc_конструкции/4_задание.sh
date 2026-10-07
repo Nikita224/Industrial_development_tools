@@ -1,0 +1,1 @@
+wc -m text.txt

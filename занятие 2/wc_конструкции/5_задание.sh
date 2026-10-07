@@ -1,0 +1,1 @@
+wc -l app.log error.log access.log

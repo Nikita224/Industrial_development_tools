@@ -1,0 +1,1 @@
+find -type f -name "*log" -syze +5M -mtime -3
