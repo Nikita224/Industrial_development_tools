@@ -1,0 +1,1 @@
+-rw------- 1 nikita nikita 187 дек  5 14:46 myapp-1.0.0.tar.gz

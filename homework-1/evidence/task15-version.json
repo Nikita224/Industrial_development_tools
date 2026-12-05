@@ -1,0 +1,20 @@
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 187,
+  "created" : "2026-12-05T11:46:18.868Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-05T11:46:18.868Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-05T11:46:18.964Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 1,
+  "total" : 1
+}
+}

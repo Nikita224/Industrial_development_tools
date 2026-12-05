@@ -1,0 +1,6 @@
+{
+  "errors" : [ {
+    "status" : 409,
+    "message" : "Checksum policy 'LocalRepoChecksumPolicy: CLIENT' rejected the artifact 'myapp-local:myapp/1.0.1-checked/myapp-1.0.1.tar.gz'. Checksums info: ChecksumsInfo{checksums={SHA-1=ChecksumInfo{type=SHA-1, original='null', actual='aa776176a561c5dab71181659ee3dd600f3a524e'}, MD5=ChecksumInfo{type=MD5, original='null', actual='5ec652c234cdfae54c925dc6bc7b704e'}, SHA-256=ChecksumInfo{type=SHA-256, original='0000', actual='b9e8d4999233fc4297a84e84d68e360b4cf30607244ab5742d09b9a3fb47bc61'}}}"
+  } ]
+}
