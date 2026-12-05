@@ -1,0 +1,11 @@
+actionlint 1.7.12
+installed by downloading from release page
+built with go1.26.1 compiler for linux/amd64
+Проверка синтаксиса workflow: OK
+Локальный прогон шага Build and verify the archive:
+./
+./VERSION
+./main.py
+Локальный прогон шага Publish to Artifactory:
+Published myapp-999001.tar.gz (HTTP 201)
+Шаги сборки и публикации выполнены на учебном сервере.

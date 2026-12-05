@@ -1,0 +1,50 @@
+name: Publish Artifactory lab artifact
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      ART_URL: ${{ secrets.ART_URL }}
+      ART_USER: ${{ secrets.ART_USER }}
+      ART_PASSWORD: ${{ secrets.ART_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and verify the archive
+        shell: bash
+        run: |
+          mkdir -p build/myapp
+          cp homework-2/myapp/main.py build/myapp/
+          printf '%s\n' "$GITHUB_RUN_NUMBER" > build/myapp/VERSION
+          tar -czf "build/myapp-$GITHUB_RUN_NUMBER.tar.gz" -C build/myapp .
+          tar -tzf "build/myapp-$GITHUB_RUN_NUMBER.tar.gz"
+          test "$(tar -xOzf "build/myapp-$GITHUB_RUN_NUMBER.tar.gz" ./VERSION)" = "$GITHUB_RUN_NUMBER"
+
+      - name: Publish to Artifactory
+        if: ${{ env.ART_URL != '' && env.ART_USER != '' && env.ART_PASSWORD != '' }}
+        shell: bash
+        run: |
+          name="myapp-$GITHUB_RUN_NUMBER.tar.gz"
+          credentials="$ART_USER:$ART_PASSWORD"
+          credentials=${credentials//\\/\\\\}
+          credentials=${credentials//\"/\\\"}
+          status=$(curl -sS --connect-timeout 10 --max-time 60 --config - \
+            --upload-file "build/$name" --output /dev/null --write-out '%{http_code}' \
+            "${ART_URL%/}/myapp-pro-local/ci/$GITHUB_RUN_NUMBER/$name" <<< "user = \"$credentials\"")
+          if [[ "$status" != 201 ]]; then
+            printf 'Artifactory returned HTTP %s\n' "$status" >&2
+            exit 1
+          fi
+          printf 'Published %s (HTTP %s)\n' "$name" "$status"
+
+      - name: Record build-only run
+        if: ${{ env.ART_URL == '' || env.ART_USER == '' || env.ART_PASSWORD == '' }}
+        run: echo 'Build verified. Artifactory publish requires the repository secrets.'

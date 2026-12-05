@@ -1,0 +1,5 @@
+developer PUT: HTTP 201
+developer DELETE: HTTP 403
+developer GET после попытки удаления: HTTP 200
+admin DELETE тестового каталога: HTTP 204
+GET после очистки: HTTP 404

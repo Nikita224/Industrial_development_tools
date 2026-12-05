@@ -1,0 +1,6 @@
+Кэш до загрузок: HTTP 404
+Запрос 1: HTTP 200, время 0.537861 с, 384581 байт
+Запрос 2: HTTP 200, время 0.013850 с, 384581 байт
+8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3  work/junit-1.jar
+8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3  work/junit-2.jar
+Кэш после загрузок: HTTP 200

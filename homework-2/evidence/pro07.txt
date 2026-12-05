@@ -1,0 +1,5 @@
+GET http://localhost:8081/artifactory/myapp-all/junit/junit/4.13.2/junit-4.13.2.jar: HTTP 200, 384581 байт
+8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3  work/junit-virtual.jar
+myapp-maven-local	LOCAL	Maven
+maven-central	REMOTE	Maven
+myapp-all	VIRTUAL	Maven

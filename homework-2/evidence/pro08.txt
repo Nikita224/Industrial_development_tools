@@ -1,0 +1,5 @@
+Публикация в dev: HTTP 201
+Перенос в prod: HTTP 201
+SHA-256 dev:       929009766d91e1a74d49b0d294cd2153ff0a00e27dcd50b409bd22fd9ec8f084
+SHA-256 скачанного: 929009766d91e1a74d49b0d294cd2153ff0a00e27dcd50b409bd22fd9ec8f084
+SHA-256 prod:      929009766d91e1a74d49b0d294cd2153ff0a00e27dcd50b409bd22fd9ec8f084

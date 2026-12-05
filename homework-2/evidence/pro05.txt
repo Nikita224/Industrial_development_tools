@@ -1,0 +1,6 @@
+Опубликовано: myapp-pro-local/myapp/1.2.0/myapp-1.2.0.tar.gz (HTTP 201)
+SHA-256 после скачивания: 929009766d91e1a74d49b0d294cd2153ff0a00e27dcd50b409bd22fd9ec8f084
+publish.sh: строка 6: ART_PASSWORD: Задайте переменную ART_PASSWORD
+Код выхода без ART_PASSWORD: 1
+Права файла netrc: 600
+myapp-pro-local	LOCAL	Generic
