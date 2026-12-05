@@ -1,0 +1,5 @@
+file,column_count,columns,issues
+"archive/customers.csv","5","customer_id|email|country|status|legacy_code","schema_mismatch"
+"catalog/products.csv","4","product_id|name|amount|description","OK"
+"customers.csv","5","customer_id|email|country|status|comment","OK"
+"sales/orders.csv","5","order_id|customer_id|product_id|amount|note","OK"

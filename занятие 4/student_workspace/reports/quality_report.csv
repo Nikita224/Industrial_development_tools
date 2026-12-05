@@ -1,0 +1,5 @@
+file,total_records,problem_records,correct_records,quality_percent,required_errors,duplicate_records,key_conflict_records,schema_error_records
+"archive/customers.csv","1","1","0","0.00","0","0","0","1"
+"catalog/products.csv","3","1","2","66.67","1","0","0","0"
+"customers.csv","5","5","0","0.00","2","2","2","0"
+"sales/orders.csv","5","4","1","20.00","1","2","2","0"

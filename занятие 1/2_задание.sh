@@ -8,3 +8,5 @@ DEBUG=false
 DATABASE_HOST=localhost
 DATABASE_PORT=5432
 EOF
+
+cat config/app.conf

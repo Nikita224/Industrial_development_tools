@@ -1,0 +1,5 @@
+file_name,relative_path,size_bytes,line_count,modified_at
+"customers.csv","archive/customers.csv",88,2,"2026-10-13 16:55:28.000000000 +0300"
+"products.csv","catalog/products.csv",112,4,"2026-10-13 16:55:32.000000000 +0300"
+"customers.csv","customers.csv",315,6,"2026-10-13 16:55:26.000000000 +0300"
+"orders.csv","sales/orders.csv",190,6,"2026-10-13 16:55:34.000000000 +0300"

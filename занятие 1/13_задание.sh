@@ -1,6 +1,6 @@
 cat > logs/system.log <<'EOF'
 10:00:00 INFO CPU usage=35%
-10:00:30 INFO MEMORY usage=81%
+10:00:30 INFO MEMORY usage=61%
 10:01:00 INFO DISK usage=45%
 10:01:30 WARNING CPU usage=82%
 10:02:00 INFO CPU usage=65%

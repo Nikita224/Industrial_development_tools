@@ -7,7 +7,7 @@ cat > logs/application.log <<'EOF'
 2026-09-22 10:04:05 INFO API GET /products 200
 2026-09-22 10:05:14 ERROR DATABASE Connection timeout
 2026-09-22 10:05:15 WARNING DATABASE Reconnecting
-2026-09-22 10:05:19 INFO DATABASE Connection established
+2026-09-22 10:05:18 INFO DATABASE Connection established
 2026-09-22 10:06:44 ERROR AUTH Invalid token
 2026-09-22 10:07:11 INFO API POST /orders 201
 2026-09-22 10:08:17 WARNING API Response time 2200ms

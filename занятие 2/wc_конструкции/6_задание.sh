@@ -1,1 +1,1 @@
-grep -o "ERROR" app.log | wc -l
+grep "ERROR" app.log | wc -l

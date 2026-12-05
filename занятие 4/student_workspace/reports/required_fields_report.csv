@@ -1,0 +1,5 @@
+file,line,field,error,value
+"catalog/products.csv","4","name","missing_value",""
+"customers.csv","6","email","missing_value","NULL"
+"customers.csv","6","country","missing_value","N/A"
+"sales/orders.csv","3","product_id","missing_value",""

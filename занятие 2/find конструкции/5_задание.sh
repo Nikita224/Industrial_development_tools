@@ -1,1 +1,1 @@
-find . -type f -name"*.log" -mtime -7
+find . -type f -name "*.log" -mtime -7

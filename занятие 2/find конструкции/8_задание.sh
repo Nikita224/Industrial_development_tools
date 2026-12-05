@@ -1,1 +1,1 @@
-find -type f -name "*log" -syze +5M -mtime -3
+find . -type f -name "*.log" -size +5M -mtime -3
